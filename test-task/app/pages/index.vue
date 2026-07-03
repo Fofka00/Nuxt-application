@@ -3,7 +3,7 @@
     <Header />
     <main class="home">
       <div class="main__content">
-        <h1 class="home__title">ТЕСТОВОЕ ЗАДАНИЕ</h1>
+        <h1 class="home__title">МАГАЗИН ОБУВИ</h1>
         <NuxtLink to="/catalog" class="home__button">В каталог</NuxtLink>
       </div>
     </main>

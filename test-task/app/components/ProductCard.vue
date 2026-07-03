@@ -13,7 +13,7 @@
 </template>
 
 <script setup lang="ts">
-import type { Product } from '~/types/product'
+import type { Product, ProductsResponse } from '~~/types/product'
 
 const props = defineProps<{ product: Product }>()
 const halfPrice = Math.ceil(props.product.price / 2)
