@@ -96,9 +96,6 @@ const formatPrice = (p: number) =>
     max-height: 80px;
     flex-wrap: wrap;
     }
-    &__image {
-        max-height: 93px;
-    }
   }
 
 }

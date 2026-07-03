@@ -185,6 +185,8 @@ const hasMore = computed(() => currentPage.value < totalPages.value)
       grid-template-columns: repeat(2, 1fr);
       gap: 0.75rem;
     }
+
+
   }
 }
 </style>
